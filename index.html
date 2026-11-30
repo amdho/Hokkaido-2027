@@ -2,7 +2,7 @@
 <html lang="zh-TW">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>史努比白色聖誕・北海道 7 日漫遊手冊 ｜ 2027/12/24 - 12/30</title>
   <style>
     :root {
@@ -10,9 +10,9 @@
       --bg-card: rgba(255, 255, 255, 0.96);
       --pine-dark: #16302b;
       --pine-mid: #284b42;
-      --snoopy-red: #d92b2b;      /* 史努比紅屋經典紅 */
+      --snoopy-red: #d92b2b;
       --snoopy-red-soft: rgba(217, 43, 43, 0.09);
-      --woodstock-gold: #eab308;  /* 糊塗塌客亮黃金 */
+      --woodstock-gold: #eab308;
       --woodstock-soft: rgba(234, 179, 8, 0.16);
       --ice-blue: #2563eb;
       --ice-blue-soft: rgba(37, 99, 235, 0.09);
@@ -66,7 +66,7 @@
       color: #ffffff;
       border-radius: 24px;
       padding: 28px 36px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       box-shadow: 0 16px 36px rgba(19, 42, 36, 0.22);
       position: relative;
       overflow: hidden;
@@ -80,7 +80,7 @@
 
     .header-left {
       flex: 1;
-      min-width: 280px;
+      min-width: 260px;
     }
 
     .header-badge {
@@ -102,6 +102,7 @@
       font-weight: 800;
       letter-spacing: 0.6px;
       color: #ffffff;
+      line-height: 1.3;
     }
 
     .header-info p {
@@ -133,7 +134,6 @@
       border-color: rgba(234, 179, 8, 0.6);
     }
 
-    /* 史努比聖誕紅屋插畫框 */
     .snoopy-hero-art {
       background: rgba(255, 255, 255, 0.1);
       border: 1.5px solid rgba(255, 255, 255, 0.25);
@@ -153,25 +153,36 @@
       font-weight: 700;
       margin-top: 4px;
       letter-spacing: 0.5px;
+      text-align: center;
+    }
+
+    /* 導覽列（支援電腦多欄與手機橫向滑動） */
+    .nav-scroll-wrap {
+      margin-bottom: 22px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .nav-scroll-wrap::-webkit-scrollbar {
+      display: none;
     }
 
     .nav-tabs {
-      display: flex;
-      flex-wrap: wrap;
+      display: inline-flex;
       gap: 8px;
-      margin-bottom: 24px;
       background: #ffffff;
       padding: 7px;
       border-radius: 16px;
       box-shadow: 0 4px 16px rgba(22, 48, 43, 0.06);
       border: 1px solid var(--border-ice);
-      width: fit-content;
+      min-width: max-content;
     }
 
     .nav-btn {
       border: none;
       background: transparent;
       padding: 10px 18px;
+      min-height: 42px;
       font-size: 13.5px;
       font-weight: 700;
       color: var(--slate-text);
@@ -181,6 +192,7 @@
       display: flex;
       align-items: center;
       gap: 7px;
+      white-space: nowrap;
     }
 
     .nav-btn:hover {
@@ -212,10 +224,11 @@
       font-size: 19px;
       font-weight: 800;
       color: var(--pine-dark);
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       display: flex;
       align-items: center;
       gap: 10px;
+      line-height: 1.35;
     }
 
     .section-title::before {
@@ -225,6 +238,7 @@
       height: 20px;
       background: linear-gradient(to bottom, var(--snoopy-red), var(--woodstock-gold));
       border-radius: 3px;
+      flex-shrink: 0;
     }
 
     /* -------------------------------------------------------------
@@ -330,9 +344,9 @@
       font-weight: 700;
       font-size: 12px;
       padding: 4px;
+      text-align: center;
     }
 
-    /* 成員分房小卡 */
     .member-bar {
       display: flex;
       flex-wrap: wrap;
@@ -346,12 +360,13 @@
       gap: 6px;
       background: #ffffff;
       border: 1.5px solid #e2e8f0;
-      padding: 6px 14px;
-      border-radius: 999px;
+      padding: 7px 14px;
+      border-radius: 12px;
       font-size: 12.5px;
       font-weight: 700;
       color: var(--pine-dark);
       box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+      line-height: 1.4;
     }
 
     .bar-chart-list {
@@ -362,9 +377,9 @@
 
     .bar-row {
       display: grid;
-      grid-template-columns: 115px 1fr 95px;
+      grid-template-columns: 115px 1fr 90px;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       font-size: 12.5px;
     }
 
@@ -400,30 +415,31 @@
       color: var(--slate-text);
       text-align: right;
       font-size: 12px;
+      white-space: nowrap;
     }
 
     .ratio-cards {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
+      gap: 10px;
       margin-bottom: 16px;
     }
 
     .ratio-box {
-      padding: 14px;
+      padding: 14px 8px;
       border-radius: 12px;
       text-align: center;
       border: 1px solid var(--border-ice);
     }
 
     .ratio-num {
-      font-size: 24px;
+      font-size: 22px;
       font-weight: 800;
       line-height: 1.2;
     }
 
     .ratio-txt {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       margin-top: 4px;
     }
@@ -438,11 +454,12 @@
 
     .feature-checklist li {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 8px;
-      padding: 8px 12px;
+      padding: 9px 12px;
       background: #f8fafc;
       border-radius: 8px;
+      line-height: 1.45;
     }
 
     /* -------------------------------------------------------------
@@ -450,7 +467,7 @@
     ------------------------------------------------------------- */
     .itinerary-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
       gap: 20px;
     }
 
@@ -482,6 +499,7 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
+      gap: 10px;
       margin-bottom: 12px;
       padding-bottom: 10px;
       border-bottom: 1px solid #e2e8f0;
@@ -491,12 +509,13 @@
       font-size: 16.5px;
       font-weight: 800;
       color: var(--pine-dark);
+      line-height: 1.35;
     }
 
     .card-date-badge {
       font-size: 12px;
       color: var(--slate-text);
-      margin-top: 2px;
+      margin-top: 3px;
       font-weight: 600;
     }
 
@@ -508,6 +527,7 @@
       border-radius: 999px;
       font-weight: 700;
       white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .core-info-box {
@@ -534,6 +554,7 @@
       padding: 2px 7px;
       border-radius: 5px;
       font-size: 11px;
+      flex-shrink: 0;
     }
 
     .label-meal { background: #fef3c7; color: #92400e; }
@@ -566,11 +587,11 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 7px;
     }
 
     .schedule-notes-list li {
-      font-size: 12px;
+      font-size: 12.5px;
       color: #334155;
       display: flex;
       align-items: baseline;
@@ -581,8 +602,9 @@
     .time-tag {
       font-weight: 700;
       color: var(--snoopy-red);
-      font-size: 11px;
+      font-size: 11.5px;
       white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .card-footer-box {
@@ -618,7 +640,7 @@
       background: var(--bg-card);
       border: 1px solid var(--border-ice);
       border-radius: 18px;
-      padding: 28px;
+      padding: 26px;
       box-shadow: var(--shadow-card);
     }
 
@@ -626,15 +648,15 @@
       background: #fefce8;
       border: 1.5px solid #fde047;
       border-radius: 12px;
-      padding: 16px 20px;
+      padding: 16px;
       margin-bottom: 22px;
     }
 
     .template-title {
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 800;
       color: #854d0e;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -646,19 +668,20 @@
       font-size: 12.5px;
       color: #422006;
       background: #ffffff;
-      padding: 10px 14px;
+      padding: 12px;
       border-radius: 8px;
       border: 1px dashed #eab308;
-      line-height: 1.5;
+      line-height: 1.55;
       user-select: all;
+      word-break: break-word;
     }
 
     .btn-copy {
       background: var(--snoopy-red);
       color: #ffffff;
       border: none;
-      padding: 6px 14px;
-      border-radius: 7px;
+      padding: 8px 14px;
+      border-radius: 8px;
       font-size: 12px;
       font-weight: 700;
       cursor: pointer;
@@ -673,8 +696,8 @@
 
     .item-input {
       flex: 1;
-      min-width: 260px;
-      padding: 11px 16px;
+      min-width: 220px;
+      padding: 12px 16px;
       border-radius: 10px;
       border: 1px solid #cbd5e1;
       font-size: 14px;
@@ -685,16 +708,17 @@
       background: var(--pine-dark);
       color: #ffffff;
       border: none;
-      padding: 11px 22px;
+      padding: 12px 22px;
       border-radius: 10px;
       font-size: 14px;
       font-weight: 700;
       cursor: pointer;
+      white-space: nowrap;
     }
 
     .items-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
       gap: 12px;
     }
 
@@ -702,10 +726,11 @@
       background: #ffffff;
       border: 1px solid #e2e8f0;
       border-radius: 12px;
-      padding: 13px 16px;
+      padding: 14px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
       transition: all 0.2s ease;
       cursor: pointer;
     }
@@ -727,14 +752,15 @@
 
     .card-left {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 12px;
       flex: 1;
     }
 
     .custom-checkbox {
-      width: 20px;
-      height: 20px;
+      width: 22px;
+      height: 22px;
+      margin-top: 2px;
       border-radius: 6px;
       border: 2px solid var(--pine-mid);
       display: flex;
@@ -752,7 +778,7 @@
 
     .custom-checkbox::after {
       content: "✓";
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 800;
       display: none;
     }
@@ -766,23 +792,25 @@
       font-weight: 700;
       color: var(--pine-dark);
       display: block;
+      line-height: 1.4;
     }
 
     .item-badge {
       font-size: 11.5px;
       color: var(--slate-text);
-      margin-top: 3px;
+      margin-top: 4px;
       display: block;
-      line-height: 1.4;
+      line-height: 1.45;
     }
 
     .btn-del {
       background: transparent;
       border: none;
       color: #94a3b8;
-      font-size: 16px;
+      font-size: 18px;
       cursor: pointer;
-      padding: 4px 6px;
+      padding: 6px 8px;
+      flex-shrink: 0;
     }
 
     .btn-del:hover {
@@ -804,6 +832,12 @@
       border-radius: 18px;
       padding: 24px;
       box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
     }
 
     .budget-table {
@@ -811,6 +845,7 @@
       border-collapse: collapse;
       font-size: 13px;
       margin-top: 12px;
+      min-width: 480px;
     }
 
     .budget-table th {
@@ -820,6 +855,7 @@
       color: var(--pine-dark);
       font-weight: 700;
       border-bottom: 2px solid #cbd5e1;
+      white-space: nowrap;
     }
 
     .budget-table td {
@@ -840,6 +876,7 @@
       border-radius: 8px;
       font-size: 13px;
       margin-bottom: 12px;
+      line-height: 1.5;
     }
 
     .note-card.bday-note {
@@ -853,11 +890,92 @@
       margin-bottom: 4px;
     }
 
+    /* -------------------------------------------------------------
+       RWD 響應式斷點（平板與手機完美適配）
+    ------------------------------------------------------------- */
     @media (max-width: 960px) {
       .visual-grid, .bottom-info-grid { grid-template-columns: 1fr; }
-      .itinerary-grid { grid-template-columns: 1fr; }
       .route-flow { flex-direction: column; align-items: stretch; }
-      .route-arrow { transform: rotate(90deg); padding: 8px 0; }
+      .route-arrow { padding: 6px 0; flex-direction: row; gap: 8px; }
+      .route-arrow span:nth-child(2) { transform: rotate(90deg); display: inline-block; }
+    }
+
+    @media (max-width: 640px) {
+      body { padding: 14px 10px 60px; }
+      
+      header {
+        padding: 20px 18px;
+        border-radius: 18px;
+        gap: 14px;
+      }
+      .header-info h1 { font-size: 21px; }
+      .header-info p { font-size: 13px; }
+      .pill-tag { font-size: 11px; padding: 4px 10px; }
+      
+      .snoopy-hero-art {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 8px 12px;
+      }
+      .snoopy-hero-art svg {
+        width: 125px;
+        height: 78px;
+      }
+      .snoopy-caption {
+        font-size: 10.5px;
+        margin-top: 0;
+        text-align: left;
+        max-width: 140px;
+      }
+
+      .vis-card, .day-card, .interactive-list-container, .table-panel, .notes-panel {
+        padding: 18px 15px;
+        border-radius: 15px;
+      }
+
+      .section-title { font-size: 17px; }
+
+      .itinerary-grid, .items-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card-top {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .bar-row {
+        grid-template-columns: 95px 1fr 78px;
+        gap: 8px;
+        font-size: 11.5px;
+      }
+
+      .ratio-cards {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .ratio-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 16px;
+        text-align: left;
+      }
+      .ratio-num { font-size: 19px; }
+
+      .schedule-notes-list li {
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .input-bar {
+        flex-direction: column;
+      }
+      .btn-add {
+        width: 100%;
+        text-align: center;
+      }
     }
   </style>
 </head>
@@ -886,44 +1004,30 @@
       <!-- 原創史努比聖誕紅屋與糊塗塌客雪景 SVG 插畫 -->
       <div class="snoopy-hero-art">
         <svg width="170" height="105" viewBox="0 0 220 135" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- 雪地地面 -->
           <ellipse cx="110" cy="122" rx="98" ry="10" fill="#E2E8F0"/>
-          <!-- 史努比經典紅色小屋 -->
           <polygon points="35,70 72,38 109,70" fill="#D92B2B" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
           <rect x="44" y="70" width="56" height="48" fill="#D92B2B" stroke="#1E293B" stroke-width="3"/>
           <path d="M62 118 V92 A10 10 0 0 1 82 92 V118 Z" fill="#1E293B"/>
-          <!-- 屋頂積雪 -->
           <path d="M32 70 Q52 60 72 36 Q92 60 112 70 Q95 76 72 48 Q49 76 32 70 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
-          <!-- 聖誕彩燈裝飾 -->
           <circle cx="48" cy="74" r="3" fill="#FACC15"/>
           <circle cx="62" cy="77" r="3" fill="#4ADE80"/>
           <circle cx="82" cy="77" r="3" fill="#38BDF8"/>
           <circle cx="96" cy="74" r="3" fill="#FACC15"/>
 
-          <!-- 史努比本尊（坐在雪地上戴聖誕帽與紅圍巾） -->
-          <!-- 身體 -->
           <ellipse cx="145" cy="95" rx="14" ry="19" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/>
-          <!-- 腳掌 -->
           <ellipse cx="137" cy="114" rx="9" ry="5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
           <ellipse cx="153" cy="114" rx="9" ry="5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
-          <!-- 紅色聖誕圍巾 -->
           <path d="M133 78 Q145 83 157 78" stroke="#D92B2B" stroke-width="6" stroke-linecap="round"/>
           <path d="M153 80 L162 93" stroke="#D92B2B" stroke-width="5" stroke-linecap="round"/>
-          <!-- 頭部 -->
           <path d="M132 62 C132 46, 166 46, 168 62 C169 72, 156 77, 144 77 C134 77, 132 70, 132 62 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/>
-          <!-- 黑鼻子 -->
           <circle cx="169" cy="59" r="4" fill="#1E293B"/>
-          <!-- 微笑與眼睛 -->
           <path d="M150 67 Q157 71 163 66" stroke="#1E293B" stroke-width="2" fill="none" stroke-linecap="round"/>
           <circle cx="153" cy="57" r="2" fill="#1E293B"/>
-          <!-- 黑色垂耳 -->
           <ellipse cx="136" cy="65" rx="6" ry="12" transform="rotate(10 136 65)" fill="#1E293B"/>
-          <!-- 聖誕紅帽 -->
           <path d="M135 50 Q147 30 162 47 Z" fill="#D92B2B" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
           <rect x="133" y="47" width="27" height="5" rx="2.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
           <circle cx="163" cy="47" r="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
 
-          <!-- 黃色小鳥 Woodstock（戴小聖誕帽） -->
           <circle cx="192" cy="103" r="7" fill="#FACC15" stroke="#1E293B" stroke-width="2.2"/>
           <path d="M198 102 L205 100 L199 105 Z" fill="#FACC15" stroke="#1E293B" stroke-width="1.8"/>
           <path d="M188 96 L192 88 L196 96 Z" fill="#D92B2B" stroke="#1E293B" stroke-width="1.5"/>
@@ -934,22 +1038,24 @@
       </div>
     </header>
 
-    <div class="nav-tabs">
-      <button class="nav-btn active" onclick="switchTab('visual-view', this)">
-        <span>🗺️</span> 可視化路線與分工總覽
-      </button>
-      <button class="nav-btn" onclick="switchTab('cards-view', this)">
-        <span>📖</span> 7 日完整行程表
-      </button>
-      <button class="nav-btn" onclick="switchTab('booking-view', this)">
-        <span>🔔</span> 搶票與蛋糕預訂清單
-      </button>
-      <button class="nav-btn" onclick="switchTab('shopping-view', this)">
-        <span>🎁</span> 伴手禮採買清單
-      </button>
-      <button class="nav-btn" onclick="switchTab('budget-view', this)">
-        <span>💰</span> 4 人預算與雪國叮嚀
-      </button>
+    <div class="nav-scroll-wrap">
+      <div class="nav-tabs">
+        <button class="nav-btn active" onclick="switchTab('visual-view', this)">
+          <span>🗺️</span> 路線與分工總覽
+        </button>
+        <button class="nav-btn" onclick="switchTab('cards-view', this)">
+          <span>📖</span> 7 日完整行程表
+        </button>
+        <button class="nav-btn" onclick="switchTab('booking-view', this)">
+          <span>🔔</span> 搶票與蛋糕預訂
+        </button>
+        <button class="nav-btn" onclick="switchTab('shopping-view', this)">
+          <span>🎁</span> 伴手禮採買清單
+        </button>
+        <button class="nav-btn" onclick="switchTab('budget-view', this)">
+          <span>💰</span> 預算與雪國叮嚀
+        </button>
+      </div>
     </div>
 
     <!-- ==============================================================
@@ -958,7 +1064,6 @@
     <div id="visual-view" class="view-section active">
       
       <div class="visual-grid">
-        <!-- 空間移動路線圖 -->
         <div class="vis-card full-span">
           <div class="section-title">北海道全段移動路線與分房配置（無折返順行）</div>
           
@@ -1017,7 +1122,6 @@
           </div>
         </div>
 
-        <!-- 左側：每日步行負荷與舒適度圖表 -->
         <div class="vis-card">
           <div class="section-title">每日步行量與輕鬆度評估</div>
           <p class="vis-subtitle">市區短程多搭配計程車（4人共乘分攤）或直達專車，讓全家每一步都輕鬆自在：</p>
@@ -1064,7 +1168,6 @@
           </p>
         </div>
 
-        <!-- 右側：6 晚住宿與餐飲結構亮點 -->
         <div class="vis-card">
           <div class="section-title">6 晚住宿與全熟溫暖美食亮點</div>
           <p class="vis-subtitle">精簡換飯店次數，配合玫伶偏好的溫暖熟食料理，同時兼顧高 CP 值：</p>
@@ -1103,7 +1206,6 @@
       
       <div class="itinerary-grid">
         
-        <!-- Day 1 -->
         <div class="day-card xmas-special">
           <div class="card-top">
             <div>
@@ -1147,7 +1249,6 @@
           </div>
         </div>
 
-        <!-- Day 2 -->
         <div class="day-card xmas-special">
           <div class="card-top">
             <div>
@@ -1192,7 +1293,6 @@
           </div>
         </div>
 
-        <!-- Day 3 (生日當天) -->
         <div class="day-card bday-special">
           <div class="card-top">
             <div>
@@ -1236,7 +1336,6 @@
           </div>
         </div>
 
-        <!-- Day 4 -->
         <div class="day-card">
           <div class="card-top">
             <div>
@@ -1280,7 +1379,6 @@
           </div>
         </div>
 
-        <!-- Day 5 -->
         <div class="day-card">
           <div class="card-top">
             <div>
@@ -1324,7 +1422,6 @@
           </div>
         </div>
 
-        <!-- Day 6 -->
         <div class="day-card">
           <div class="card-top">
             <div>
@@ -1368,7 +1465,6 @@
           </div>
         </div>
 
-        <!-- Day 7 -->
         <div class="day-card">
           <div class="card-top">
             <div>
@@ -1656,52 +1752,54 @@
         
         <div class="table-panel">
           <div class="section-title">每人費用預算估算（2027/12/24 – 12/30 聖誕檔期）</div>
-          <table class="budget-table">
-            <thead>
-              <tr>
-                <th>項目</th>
-                <th>預估金額 (NTD / 人)</th>
-                <th>4 人同行說明</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>國際機票（傳統航空）</strong></td>
-                <td class="amount-cell">NT$ 20,000 ~ 26,000</td>
-                <td>函館進、新千歲出（避開12/31與1/1最高峰，2027年1~2月搶票）</td>
-              </tr>
-              <tr>
-                <td><strong>住宿費用（6 晚）</strong></td>
-                <td class="amount-cell">NT$ 17,000 ~ 22,000</td>
-                <td>函館2晚＋洞爺湖1晚(乃之風一泊二食)＋札幌3晚（均攤2間雙床房/四人房）</td>
-              </tr>
-              <tr>
-                <td><strong>全段交通（台＋日）</strong></td>
-                <td class="amount-cell">NT$ 7,000 ~ 8,000</td>
-                <td>嘉義桃園高鐵來回、JR特急北斗號指定席、小樽快車、滑雪專車與短程計程車</td>
-              </tr>
-              <tr>
-                <td><strong>餐飲、蛋糕與門票</strong></td>
-                <td class="amount-cell">NT$ 7,500 ~ 9,500</td>
-                <td>含和牛壽喜燒包廂、全熟帝王蟹會席、12cm生日圓蛋糕、函館山纜車、五稜郭塔</td>
-              </tr>
-              <tr>
-                <td><strong>滑雪全套裝備租借</strong></td>
-                <td class="amount-cell">NT$ 2,500 ~ 3,500</td>
-                <td>僅滑雪的 3 人計算（玫伶在暖氣咖啡廳賞雪此項為 0）</td>
-              </tr>
-              <tr>
-                <td><strong>保險與 eSIM 網卡</strong></td>
-                <td class="amount-cell">NT$ 1,200</td>
-                <td>7天高速吃到飽 eSIM ＋ 冬季雪國旅遊不便險與海外醫療險</td>
-              </tr>
-              <tr style="background: rgba(22, 48, 43, 0.08);">
-                <td><strong>每人預估總花費</strong></td>
-                <td class="amount-cell" style="font-size: 15.5px;">約 NT$ 52,000 ~ 68,000</td>
-                <td><em>高CP值務實估價（不含個人伴手禮採買）</em></td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="table-scroll">
+            <table class="budget-table">
+              <thead>
+                <tr>
+                  <th>項目</th>
+                  <th>預估金額 (NTD / 人)</th>
+                  <th>4 人同行說明</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>國際機票（傳統航空）</strong></td>
+                  <td class="amount-cell">NT$ 20,000 ~ 26,000</td>
+                  <td>函館進、新千歲出（避開12/31與1/1最高峰，2027年1~2月搶票）</td>
+                </tr>
+                <tr>
+                  <td><strong>住宿費用（6 晚）</strong></td>
+                  <td class="amount-cell">NT$ 17,000 ~ 22,000</td>
+                  <td>函館2晚＋洞爺湖1晚(乃之風一泊二食)＋札幌3晚（均攤2間雙床房/四人房）</td>
+                </tr>
+                <tr>
+                  <td><strong>全段交通（台＋日）</strong></td>
+                  <td class="amount-cell">NT$ 7,000 ~ 8,000</td>
+                  <td>嘉義桃園高鐵來回、JR特急北斗號指定席、小樽快車、滑雪專車與短程計程車</td>
+                </tr>
+                <tr>
+                  <td><strong>餐飲、蛋糕與門票</strong></td>
+                  <td class="amount-cell">NT$ 7,500 ~ 9,500</td>
+                  <td>含和牛壽喜燒包廂、全熟帝王蟹會席、12cm生日圓蛋糕、函館山纜車、五稜郭塔</td>
+                </tr>
+                <tr>
+                  <td><strong>滑雪全套裝備租借</strong></td>
+                  <td class="amount-cell">NT$ 2,500 ~ 3,500</td>
+                  <td>僅滑雪的 3 人計算（玫伶在暖氣咖啡廳賞雪此項為 0）</td>
+                </tr>
+                <tr>
+                  <td><strong>保險與 eSIM 網卡</strong></td>
+                  <td class="amount-cell">NT$ 1,200</td>
+                  <td>7天高速吃到飽 eSIM ＋ 冬季雪國旅遊不便險與海外醫療險</td>
+                </tr>
+                <tr style="background: rgba(22, 48, 43, 0.08);">
+                  <td><strong>每人預估總花費</strong></td>
+                  <td class="amount-cell" style="font-size: 15.5px;">約 NT$ 52,000 ~ 68,000</td>
+                  <td><em>高CP值務實估價（不含個人伴手禮採買）</em></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
 
         <div class="notes-panel">
@@ -1719,7 +1817,7 @@
 
           <div class="note-card">
             <strong>🥾 3. 雪地防滑與步數保護：</strong>
-            務必穿防水防滑雪靴，抵達函館第一晚就去超商買「套鞋式橡膠冰爪」。4 人同行搭市區短程計程車（起跳約 600~700 日圓）每人分攤不到台幣 40 元，能大幅減少在雪地步行的體力消耗。
+            務必穿防水防滑雪靴，抵達函館第一晚就去超商買「套鞋式橡膠冰爪」。4 人同行搭市區短程計程車（起跳約 600~700 日圓）每人分攤不到台幣 40 元，能大幅減少雪地步行的體力消耗。
           </div>
 
           <div class="note-card">
