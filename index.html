@@ -460,3 +460,1405 @@
       border-radius: 18px;
       padding: 22px;
       box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease;
+    }
+
+    .day-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .day-card.xmas-special {
+      border-top: 4px solid var(--snoopy-red);
+    }
+
+    .day-card.bday-special {
+      border-top: 4px solid var(--woodstock-gold);
+      background: linear-gradient(to bottom, #fefce8, #ffffff 35%);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .card-day-title {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--pine-dark);
+    }
+
+    .card-date-badge {
+      font-size: 12px;
+      color: var(--slate-text);
+      margin-top: 2px;
+      font-weight: 600;
+    }
+
+    .steps-pill {
+      font-size: 11px;
+      background: var(--ice-blue-soft);
+      color: var(--ice-blue);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .core-info-box {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .core-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 12.5px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+    }
+
+    .core-label {
+      font-weight: 700;
+      white-space: nowrap;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-size: 11px;
+    }
+
+    .label-meal { background: #fef3c7; color: #92400e; }
+    .label-trans { background: #dbeafe; color: #1e40af; }
+    .label-lug { background: #dcfce7; color: #166534; }
+
+    .core-desc {
+      color: var(--ink-black);
+      flex: 1;
+      line-height: 1.45;
+    }
+
+    .schedule-notes-box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      flex-grow: 1;
+    }
+
+    .schedule-notes-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--pine-mid);
+      margin-bottom: 8px;
+    }
+
+    .schedule-notes-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .schedule-notes-list li {
+      font-size: 12px;
+      color: #334155;
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      line-height: 1.45;
+    }
+
+    .time-tag {
+      font-weight: 700;
+      color: var(--snoopy-red);
+      font-size: 11px;
+      white-space: nowrap;
+    }
+
+    .card-footer-box {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px dashed #cbd5e1;
+      font-size: 12.5px;
+    }
+
+    .hotel-line {
+      color: var(--pine-dark);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .room-badge {
+      background: var(--pine-dark);
+      color: #ffffff;
+      font-size: 10.5px;
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-weight: 600;
+    }
+
+    /* -------------------------------------------------------------
+       TAB 3 & 4: 互動清單與預約範本
+    ------------------------------------------------------------- */
+    .interactive-list-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border-ice);
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .template-box {
+      background: #fefce8;
+      border: 1.5px solid #fde047;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 22px;
+    }
+
+    .template-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: #854d0e;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .template-text {
+      font-size: 12.5px;
+      color: #422006;
+      background: #ffffff;
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px dashed #eab308;
+      line-height: 1.5;
+      user-select: all;
+    }
+
+    .btn-copy {
+      background: var(--snoopy-red);
+      color: #ffffff;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .input-bar {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .item-input {
+      flex: 1;
+      min-width: 260px;
+      padding: 11px 16px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .btn-add {
+      background: var(--pine-dark);
+      color: #ffffff;
+      border: none;
+      padding: 11px 22px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .items-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 12px;
+    }
+
+    .checkable-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .checkable-card:hover {
+      border-color: var(--snoopy-red);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+
+    .checkable-card.checked {
+      background: #f1f5f9;
+      opacity: 0.72;
+    }
+
+    .checkable-card.checked .item-main-text {
+      text-decoration: line-through;
+      color: var(--slate-text);
+    }
+
+    .card-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .custom-checkbox {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      border: 2px solid var(--pine-mid);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: #ffffff;
+    }
+
+    .checkable-card.checked .custom-checkbox {
+      background: var(--snoopy-red);
+      border-color: var(--snoopy-red);
+      color: #ffffff;
+    }
+
+    .custom-checkbox::after {
+      content: "✓";
+      font-size: 13px;
+      font-weight: 800;
+      display: none;
+    }
+
+    .checkable-card.checked .custom-checkbox::after {
+      display: block;
+    }
+
+    .item-main-text {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--pine-dark);
+      display: block;
+    }
+
+    .item-badge {
+      font-size: 11.5px;
+      color: var(--slate-text);
+      margin-top: 3px;
+      display: block;
+      line-height: 1.4;
+    }
+
+    .btn-del {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-size: 16px;
+      cursor: pointer;
+      padding: 4px 6px;
+    }
+
+    .btn-del:hover {
+      color: var(--snoopy-red);
+    }
+
+    /* -------------------------------------------------------------
+       TAB 5: 費用預估與雪國叮嚀
+    ------------------------------------------------------------- */
+    .bottom-info-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 24px;
+    }
+
+    .table-panel, .notes-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-ice);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .budget-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-top: 12px;
+    }
+
+    .budget-table th {
+      text-align: left;
+      padding: 11px 12px;
+      background: #f1f5f9;
+      color: var(--pine-dark);
+      font-weight: 700;
+      border-bottom: 2px solid #cbd5e1;
+    }
+
+    .budget-table td {
+      padding: 11px 12px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .amount-cell {
+      font-weight: 800;
+      color: var(--snoopy-red);
+      white-space: nowrap;
+    }
+
+    .note-card {
+      background: #f8fafc;
+      border-left: 4px solid var(--pine-mid);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    .note-card.bday-note {
+      border-left-color: var(--woodstock-gold);
+      background: #fefce8;
+    }
+
+    .note-card strong {
+      color: var(--pine-dark);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    @media (max-width: 960px) {
+      .visual-grid, .bottom-info-grid { grid-template-columns: 1fr; }
+      .itinerary-grid { grid-template-columns: 1fr; }
+      .route-flow { flex-direction: column; align-items: stretch; }
+      .route-arrow { transform: rotate(90deg); padding: 8px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <canvas id="snow-canvas"></canvas>
+
+  <div class="main-wrap">
+    
+    <header>
+      <div class="header-left">
+        <div class="header-info">
+          <div class="header-badge">🎄 Snoopy 白色聖誕 × 12/26 沂庭生日雪國之旅</div>
+          <h1>❄️ 北海道雪國 7 日漫遊手冊</h1>
+          <p>2027/12/24（五）– 12/30（四） ｜ 旅伴：玫伶、奐霆、楊恂、沂庭</p>
+        </div>
+
+        <div class="header-tags">
+          <span class="pill-tag pill-gold">✨ 12/25 函館聖誕煙火</span>
+          <span class="pill-tag pill-gold">🎂 12/26 洞爺湖景席＆圓形生日蛋糕</span>
+          <span class="pill-tag">⛷️ 12/28 札幌滑雪 / 玫伶暖氣賞雪</span>
+          <span class="pill-tag">🎆 12/30 返台接軌跨年</span>
+        </div>
+      </div>
+
+      <!-- 原創史努比聖誕紅屋與糊塗塌客雪景 SVG 插畫 -->
+      <div class="snoopy-hero-art">
+        <svg width="170" height="105" viewBox="0 0 220 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- 雪地地面 -->
+          <ellipse cx="110" cy="122" rx="98" ry="10" fill="#E2E8F0"/>
+          <!-- 史努比經典紅色小屋 -->
+          <polygon points="35,70 72,38 109,70" fill="#D92B2B" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+          <rect x="44" y="70" width="56" height="48" fill="#D92B2B" stroke="#1E293B" stroke-width="3"/>
+          <path d="M62 118 V92 A10 10 0 0 1 82 92 V118 Z" fill="#1E293B"/>
+          <!-- 屋頂積雪 -->
+          <path d="M32 70 Q52 60 72 36 Q92 60 112 70 Q95 76 72 48 Q49 76 32 70 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+          <!-- 聖誕彩燈裝飾 -->
+          <circle cx="48" cy="74" r="3" fill="#FACC15"/>
+          <circle cx="62" cy="77" r="3" fill="#4ADE80"/>
+          <circle cx="82" cy="77" r="3" fill="#38BDF8"/>
+          <circle cx="96" cy="74" r="3" fill="#FACC15"/>
+
+          <!-- 史努比本尊（坐在雪地上戴聖誕帽與紅圍巾） -->
+          <!-- 身體 -->
+          <ellipse cx="145" cy="95" rx="14" ry="19" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/>
+          <!-- 腳掌 -->
+          <ellipse cx="137" cy="114" rx="9" ry="5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+          <ellipse cx="153" cy="114" rx="9" ry="5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.5"/>
+          <!-- 紅色聖誕圍巾 -->
+          <path d="M133 78 Q145 83 157 78" stroke="#D92B2B" stroke-width="6" stroke-linecap="round"/>
+          <path d="M153 80 L162 93" stroke="#D92B2B" stroke-width="5" stroke-linecap="round"/>
+          <!-- 頭部 -->
+          <path d="M132 62 C132 46, 166 46, 168 62 C169 72, 156 77, 144 77 C134 77, 132 70, 132 62 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/>
+          <!-- 黑鼻子 -->
+          <circle cx="169" cy="59" r="4" fill="#1E293B"/>
+          <!-- 微笑與眼睛 -->
+          <path d="M150 67 Q157 71 163 66" stroke="#1E293B" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <circle cx="153" cy="57" r="2" fill="#1E293B"/>
+          <!-- 黑色垂耳 -->
+          <ellipse cx="136" cy="65" rx="6" ry="12" transform="rotate(10 136 65)" fill="#1E293B"/>
+          <!-- 聖誕紅帽 -->
+          <path d="M135 50 Q147 30 162 47 Z" fill="#D92B2B" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+          <rect x="133" y="47" width="27" height="5" rx="2.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="163" cy="47" r="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+
+          <!-- 黃色小鳥 Woodstock（戴小聖誕帽） -->
+          <circle cx="192" cy="103" r="7" fill="#FACC15" stroke="#1E293B" stroke-width="2.2"/>
+          <path d="M198 102 L205 100 L199 105 Z" fill="#FACC15" stroke="#1E293B" stroke-width="1.8"/>
+          <path d="M188 96 L192 88 L196 96 Z" fill="#D92B2B" stroke="#1E293B" stroke-width="1.5"/>
+          <line x1="190" y1="110" x2="189" y2="117" stroke="#1E293B" stroke-width="2"/>
+          <line x1="194" y1="110" x2="195" y2="117" stroke="#1E293B" stroke-width="2"/>
+        </svg>
+        <div class="snoopy-caption">MERRY CHRISTMAS ＆ HAPPY BIRTHDAY</div>
+      </div>
+    </header>
+
+    <div class="nav-tabs">
+      <button class="nav-btn active" onclick="switchTab('visual-view', this)">
+        <span>🗺️</span> 可視化路線與分工總覽
+      </button>
+      <button class="nav-btn" onclick="switchTab('cards-view', this)">
+        <span>📖</span> 7 日完整行程表
+      </button>
+      <button class="nav-btn" onclick="switchTab('booking-view', this)">
+        <span>🔔</span> 搶票與蛋糕預訂清單
+      </button>
+      <button class="nav-btn" onclick="switchTab('shopping-view', this)">
+        <span>🎁</span> 伴手禮採買清單
+      </button>
+      <button class="nav-btn" onclick="switchTab('budget-view', this)">
+        <span>💰</span> 4 人預算與雪國叮嚀
+      </button>
+    </div>
+
+    <!-- ==============================================================
+         TAB 1: 可視化路線與行程總覽
+    ============================================================== -->
+    <div id="visual-view" class="view-section active">
+      
+      <div class="visual-grid">
+        <!-- 空間移動路線圖 -->
+        <div class="vis-card full-span">
+          <div class="section-title">北海道全段移動路線與分房配置（無折返順行）</div>
+          
+          <div class="member-bar">
+            <span class="member-chip">🐾 旅遊成員（4位）：玫伶、奐霆、楊恂、沂庭</span>
+            <span class="member-chip">🛏️ 市區雙床房配置：Room 1（沂庭＋楊恂）｜ Room 2（玫伶＋奐霆）</span>
+            <span class="member-chip">♨️ 洞爺湖溫泉房：和洋室四人房（或 2 間湖景雙人房）</span>
+          </div>
+          
+          <div class="route-flow">
+            <div class="route-node highlight-xmas">
+              <span class="node-tag tag-red">🎄 12/24 - 12/26（2 晚）</span>
+              <div class="node-city">1. 函館 Hakodate</div>
+              <div class="node-stay">百萬夜景・聖誕港灣煙火</div>
+              <div class="node-hotel">🏨 Century Marina 函館<br>（2 間雙床房・冠軍海鮮早餐）</div>
+            </div>
+
+            <div class="route-arrow">
+              <span>🚆 JR 特急北斗號</span>
+              <span style="font-size:18px;">➔</span>
+              <span>約 1 小時 45 分</span>
+            </div>
+
+            <div class="route-node highlight-bday">
+              <span class="node-tag tag-gold">🎂 12/26 沂庭生日（1 晚）</span>
+              <div class="node-city">2. 洞爺湖 Lake Toya</div>
+              <div class="node-stay">無邊際名湯・湖景席＆圓形蛋糕</div>
+              <div class="node-hotel">🏨 洞爺湖 乃之風度假酒店<br>（和洋室四人房・一泊二食）</div>
+            </div>
+
+            <div class="route-arrow">
+              <span>🚆 JR 特急北斗號</span>
+              <span style="font-size:18px;">➔</span>
+              <span>約 1 小時 55 分</span>
+            </div>
+
+            <div class="route-node">
+              <span class="node-tag tag-blue">⛷️ 12/27 - 12/30（3 晚連住）</span>
+              <div class="node-city">3. 札幌 Sapporo ＆ 小樽</div>
+              <div class="node-stay">運河雪景・滑雪體驗・和牛蟹宴</div>
+              <div class="node-hotel">🏨 Vessel Campana 薄野<br>（2 間雙床房・連住不搬行李）</div>
+            </div>
+
+            <div class="route-arrow">
+              <span>🚆 JR 快速 Airport</span>
+              <span style="font-size:18px;">➔</span>
+              <span>約 37 分鐘直達機場</span>
+            </div>
+
+            <div class="route-node">
+              <span class="node-tag tag-red">🎆 12/30 返台</span>
+              <div class="node-city">4. 新千歲機場返台</div>
+              <div class="node-stay">平安返抵嘉義（隔天跨年！）</div>
+              <div class="node-hotel">🏠 圓滿結束雪國慶生之旅</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 左側：每日步行負荷與舒適度圖表 -->
+        <div class="vis-card">
+          <div class="section-title">每日步行量與輕鬆度評估</div>
+          <p class="vis-subtitle">市區短程多搭配計程車（4人共乘分攤）或直達專車，讓全家每一步都輕鬆自在：</p>
+          
+          <div class="bar-chart-list">
+            <div class="bar-row">
+              <span class="bar-label">12/24 Day 1</span>
+              <div class="bar-track"><div class="bar-fill easy" style="width: 62%;"></div></div>
+              <span class="bar-val">~7,500 步</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">12/25 Day 2</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 78%;"></div></div>
+              <span class="bar-val">~9,500 步</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">12/26 Day 3 🎂</span>
+              <div class="bar-track"><div class="bar-fill easy" style="width: 60%;"></div></div>
+              <span class="bar-val">~7,200 步</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">12/27 Day 4</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 85%;"></div></div>
+              <span class="bar-val">~10,200 步</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">12/28 Day 5</span>
+              <div class="bar-track"><div class="bar-fill active-day" style="width: 90%;"></div></div>
+              <span class="bar-val">玫伶 5,500 步</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">12/29 Day 6</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+              <span class="bar-val">~9,600 步</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">12/30 Day 7</span>
+              <div class="bar-track"><div class="bar-fill easy" style="width: 50%;"></div></div>
+              <span class="bar-val">~6,000 步</span>
+            </div>
+          </div>
+          <p style="font-size: 11.5px; color: var(--slate-text); margin-top: 14px;">
+            * 註：12/28 滑雪日採分流制，沂庭、楊恂、奐霆滑雪約 1.1 萬步；玫伶在暖氣景觀咖啡廳喝咖啡賞雪僅約 5,500 步。
+          </p>
+        </div>
+
+        <!-- 右側：6 晚住宿與餐飲結構亮點 -->
+        <div class="vis-card">
+          <div class="section-title">6 晚住宿與全熟溫暖美食亮點</div>
+          <p class="vis-subtitle">精簡換飯店次數，配合玫伶偏好的溫暖熟食料理，同時兼顧高 CP 值：</p>
+
+          <div class="ratio-cards">
+            <div class="ratio-box" style="background: var(--snoopy-red-soft);">
+              <div class="ratio-num" style="color: var(--snoopy-red);">2 晚</div>
+              <div class="ratio-txt">函館連住不搬家</div>
+            </div>
+            <div class="ratio-box" style="background: var(--woodstock-soft);">
+              <div class="ratio-num" style="color: #854d0e;">1 晚</div>
+              <div class="ratio-txt">洞爺湖生日名湯</div>
+            </div>
+            <div class="ratio-box" style="background: var(--ice-blue-soft);">
+              <div class="ratio-num" style="color: var(--ice-blue);">3 晚</div>
+              <div class="ratio-txt">札幌連住中心點</div>
+            </div>
+          </div>
+
+          <ul class="feature-checklist">
+            <li><span>🎂</span><span><strong>12/26 沂庭生日慶生</strong>：乃之風湖景窗邊 4 人席＋預訂 12cm 圓形草莓鮮奶油蛋糕與燭光祝賀。</span></li>
+            <li><span>🍲</span><span><strong>溫暖熟食為主（配合玫伶口味）</strong>：安排炭烤花魚一夜干、和牛壽喜燒熱鍋、全熟帝王蟹會席與湯咖哩。</span></li>
+            <li><span>🥩</span><span><strong>百匯餐食真材實料</strong>：4 人吃得飽足（現煎牛排、蒸海鮮、道產熱湯與豐盛熟食）。</span></li>
+            <li><span>🎆</span><span><strong>雙重節慶全包辦</strong>：12/25 函館聖誕煙火；12/30 返台，12/31 剛好在台灣熱鬧跨年。</span></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ==============================================================
+         TAB 2: 7 日完整行程表
+    ============================================================== -->
+    <div id="cards-view" class="view-section">
+      <div class="section-title">每日行程詳細規劃（2027/12/24 – 12/30）</div>
+      
+      <div class="itinerary-grid">
+        
+        <!-- Day 1 -->
+        <div class="day-card xmas-special">
+          <div class="card-top">
+            <div>
+              <div class="card-day-title">Day 1 ｜ 平安夜飛抵函館・百萬聖誕夜景</div>
+              <div class="card-date-badge">2027/12/24（週五・平安夜）</div>
+            </div>
+            <span class="steps-pill">約 7,500 步</span>
+          </div>
+
+          <div class="core-info-box">
+            <div class="core-row">
+              <span class="core-label label-meal">🍴 三餐</span>
+              <span class="core-desc"><strong>早：</strong>高鐵輕食 ｜ <strong>午：</strong>航班機上餐 ｜ <strong>晚：</strong>きくよ食堂（炭烤花魚一夜干定食、熱螃蟹粥）</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-trans">🚗 交通</span>
+              <span class="core-desc">08:30 嘉義高鐵 ➔ 10:00 桃機報到 ➔ 12:00-16:30 飛函館 ➔ 機場巴士直達飯店 ➔ 計程車接駁纜車站</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-lug">🧳 行李</span>
+              <span class="core-desc">17:30 抵達飯店辦理入住，4 個大行李箱推進房間後輕裝出門賞夜景。</span>
+            </div>
+          </div>
+
+          <div class="schedule-notes-box">
+            <div class="schedule-notes-title">🐾 平安夜時程重點</div>
+            <ul class="schedule-notes-list">
+              <li><span class="time-tag">10:00 - 11:30</span><span>桃園機場第一航廈從容報到、託運行李與通關。</span></li>
+              <li><span class="time-tag">17:30 - 18:15</span><span>Century Marina 辦理入住，大行李放妥。</span></li>
+              <li><span class="time-tag">18:30 - 19:40</span><span>搭計程車轉函館山纜車（末班 20:50），平安夜欣賞白雪覆蓋的雙弧線百萬夜景。</span></li>
+              <li><span class="time-tag">19:50 - 21:15</span><span>朝市旁熟食名店享用熱騰騰烤花魚定食與海鮮茶碗蒸。</span></li>
+              <li><span class="time-tag">21:30 - 23:00</span><span>頂樓「天宮之湯」露天風呂泡湯驅寒。</span></li>
+            </ul>
+          </div>
+
+          <div class="card-footer-box">
+            <div class="hotel-line">
+              <span>🏨 Century Marina 函館（連住第 1 晚）</span>
+              <span class="room-badge">2 間雙床房</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 2 -->
+        <div class="day-card xmas-special">
+          <div class="card-top">
+            <div>
+              <div class="card-day-title">Day 2 ｜ 函館朝市・五稜郭雪堡・聖誕港灣煙火</div>
+              <div class="card-date-badge">2027/12/25（週六・聖誕節）</div>
+            </div>
+            <span class="steps-pill">約 9,500 步</span>
+          </div>
+
+          <div class="core-info-box">
+            <div class="core-row">
+              <span class="core-label label-meal">🍴 三餐</span>
+              <span class="core-desc"><strong>早：</strong>飯店冠軍百匯早餐（熟食海味、現烤時蔬豐富） ｜ <strong>午：</strong>幸運小丑漢堡 ｜ <strong>晚：</strong>函館在地和食御膳</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-trans">🚗 交通</span>
+              <span class="core-desc">函館路面電車（市電） ＋ 短程計程車（4人共乘分攤超划算且省腳力）</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-lug">🧳 行李</span>
+              <span class="core-desc">函館連住第 2 晚，白天兩手空空出門，下午可回房泡茶午休。</span>
+            </div>
+          </div>
+
+          <div class="schedule-notes-box">
+            <div class="schedule-notes-title">🎄 聖誕節限定活動</div>
+            <ul class="schedule-notes-list">
+              <li><span class="time-tag">07:45 - 09:15</span><span>享用全日評比第一名的 Century Marina 豐盛早餐。</span></li>
+              <li><span class="time-tag">09:30 - 11:30</span><span>函館朝市室內平坦步道走逛，看活烏賊與北海道哈密瓜。</span></li>
+              <li><span class="time-tag">12:00 - 13:30</span><span>金森紅磚倉庫拍照，午餐品嚐函館限定小丑漢堡與起司蛋糕。</span></li>
+              <li><span class="time-tag">14:00 - 15:45</span><span>搭乘五稜郭塔電梯登頂，俯瞰白雪五芒星要塞。</span></li>
+              <li><span class="time-tag">17:30 - 18:30</span><span><strong>🎄 聖誕限定亮點：</strong>返回金森倉庫海灣欣賞巨型海上聖誕樹點燈，<strong>18:00 觀看聖誕港灣煙火秀</strong>！</span></li>
+              <li><span class="time-tag">18:45 - 20:15</span><span>市區溫暖日式居酒屋或和食餐廳享用熟食晚餐。</span></li>
+            </ul>
+          </div>
+
+          <div class="card-footer-box">
+            <div class="hotel-line">
+              <span>🏨 Century Marina 函館（連住第 2 晚）</span>
+              <span class="room-badge">2 間雙床房</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 3 (生日當天) -->
+        <div class="day-card bday-special">
+          <div class="card-top">
+            <div>
+              <div class="card-day-title">Day 3 ｜ 🎂 沂庭生日快樂！洞爺湖名湯＆圓形蛋糕</div>
+              <div class="card-date-badge">2027/12/26（週日・沂庭生日）</div>
+            </div>
+            <span class="steps-pill">約 7,200 步</span>
+          </div>
+
+          <div class="core-info-box">
+            <div class="core-row">
+              <span class="core-label label-meal">🍴 三餐</span>
+              <span class="core-desc"><strong>早：</strong>飯店百匯朝食 ｜ <strong>午：</strong>洞爺湖畔景觀餐廳熱食 ｜ <strong>晚：</strong>乃之風湖景百匯（已備註湖景窗邊 4 人席＋12cm 圓形草莓蛋糕慶生）</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-trans">🚗 交通</span>
+              <span class="core-desc">JR 特急北斗號（函館 ➔ 洞爺，約 1 小時 45 分） ＋ 飯店預約免費接駁車直達</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-lug">🧳 行李</span>
+              <span class="core-desc">大行李置於特急指定席大型行李架，抵達洞爺湖直接推入飯店進房。</span>
+            </div>
+          </div>
+
+          <div class="schedule-notes-box">
+            <div class="schedule-notes-title">🎂 生日特別時程</div>
+            <ul class="schedule-notes-list">
+              <li><span class="time-tag">09:15 - 09:45</span><span>退房後步行 5 分鐘至 JR 函館站。</span></li>
+              <li><span class="time-tag">10:05 - 11:50</span><span>搭乘暖氣 JR 特急北斗號北上洞爺，沿途欣賞雪海景觀。</span></li>
+              <li><span class="time-tag">14:30 - 17:00</span><span>入住乃之風，在落地窗前欣賞平靜不凍湖與遠處白雪羊蹄山，體驗足湯。</span></li>
+              <li><span class="time-tag">17:30 - 19:30</span><span><strong>🎂 生日晚宴：</strong>入座提前備註的<strong>湖景窗邊四人席</strong>，享用現煎牛排、蒸海鮮百匯，餐後服務人員送上預訂的 <strong>12cm 圓形草莓鮮奶油生日蛋糕</strong>點蠟燭慶生！</span></li>
+              <li><span class="time-tag">20:15 - 21:30</span><span>頂樓無邊際露天風呂「TENQOO」仰望星空泡湯。</span></li>
+            </ul>
+          </div>
+
+          <div class="card-footer-box">
+            <div class="hotel-line">
+              <span>🏨 洞爺湖景 乃之風度假酒店</span>
+              <span class="room-badge">和洋室四人房 / 2間雙人房</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 4 -->
+        <div class="day-card">
+          <div class="card-top">
+            <div>
+              <div class="card-day-title">Day 4 ｜ 抵達札幌・小樽運河浪漫雪景</div>
+              <div class="card-date-badge">2027/12/27（週一）</div>
+            </div>
+            <span class="steps-pill">約 10,200 步</span>
+          </div>
+
+          <div class="core-info-box">
+            <div class="core-row">
+              <span class="core-label label-meal">🍴 三餐</span>
+              <span class="core-desc"><strong>早：</strong>乃之風湖景早餐 ｜ <strong>午：</strong>札幌 Suage+ 暖胃野菜嫩雞湯咖哩 ｜ <strong>晚：</strong>小樽蒸烤海鮮定食 / 溫暖鍋物</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-trans">🚗 交通</span>
+              <span class="core-desc">JR 特急北斗號（洞爺 ➔ 札幌 115 分） ＋ 下午搭 JR 快速電車往返小樽（單程 35 分）</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-lug">🧳 行李</span>
+              <span class="core-desc">中午前抵達札幌先將 4 個大行李箱推進 Vessel Campana（連住 3 晚不搬家），下午輕裝去小樽。</span>
+            </div>
+          </div>
+
+          <div class="schedule-notes-box">
+            <div class="schedule-notes-title">❄️ 小樽雪景時程</div>
+            <ul class="schedule-notes-list">
+              <li><span class="time-tag">09:18 - 11:15</span><span>搭乘 JR 特急北斗號直達札幌站。</span></li>
+              <li><span class="time-tag">11:30 - 12:15</span><span>辦理入住 Vessel Hotel Campana 薄野，放妥大行李。</span></li>
+              <li><span class="time-tag">12:30 - 13:30</span><span>品嚐熱騰騰的北海道名物「野菜雞肉湯咖哩」，暖身又開胃。</span></li>
+              <li><span class="time-tag">13:45 - 17:30</span><span>搭海岸列車至小樽，逛童話十字路口、北菓樓吃泡芙，黃昏看瓦斯燈映白雪運河。</span></li>
+              <li><span class="time-tag">17:45 - 19:15</span><span>小樽享用熱食海鮮御膳，隨後搭車 35 分鐘返回札幌休息。</span></li>
+            </ul>
+          </div>
+
+          <div class="card-footer-box">
+            <div class="hotel-line">
+              <span>🏨 Vessel Hotel Campana 薄野（連住第 1 晚）</span>
+              <span class="room-badge">2 間雙床房</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 5 -->
+        <div class="day-card">
+          <div class="card-top">
+            <div>
+              <div class="card-day-title">Day 5 ｜ 滑雪初體驗・玫伶暖氣賞雪・和牛壽喜燒</div>
+              <div class="card-date-badge">2027/12/28（週二）</div>
+            </div>
+            <span class="steps-pill">玫伶 5,500 步 / 滑雪組 1.1 萬步</span>
+          </div>
+
+          <div class="core-info-box">
+            <div class="core-row">
+              <span class="core-label label-meal">🍴 三餐</span>
+              <span class="core-desc"><strong>早：</strong>Vessel 豐盛百匯早餐 ｜ <strong>午：</strong>滑雪中心熱拉麵/咖哩 ｜ <strong>晚：</strong>頂級黑毛和牛壽喜燒 / 涮涮鍋（禪 ZEN 或 富士山包廂）</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-trans">🚗 交通</span>
+              <span class="core-desc">滑雪直達來回專車巴士（札幌站前總站直達札幌國際滑雪場，免風雪轉車）</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-lug">🧳 行李</span>
+              <span class="core-desc">大行李留置飯店客房，僅攜帶保暖衣物輕裝搭專車出發。</span>
+            </div>
+          </div>
+
+          <div class="schedule-notes-box">
+            <div class="schedule-notes-title">⛷️ 雪場分流與慶祝晚餐</div>
+            <ul class="schedule-notes-list">
+              <li><span class="time-tag">08:45 - 10:00</span><span>搭乘專車直達札幌國際滑雪場大廳。</span></li>
+              <li><span class="time-tag">10:15 - 12:45</span><span><strong>分流體驗：</strong>沂庭、楊恂、奐霆在平緩綠道租裝備滑雪；玫伶在暖氣落地窗景觀咖啡廳喝熱可可賞雪拍照。</span></li>
+              <li><span class="time-tag">13:00 - 14:15</span><span>全家於滑雪中心室內食堂會合，吃熱拉麵與咖哩飯。</span></li>
+              <li><span class="time-tag">14:30 - 15:45</span><span>搭專車返回札幌市區，車上安穩補眠。</span></li>
+              <li><span class="time-tag">18:00 - 20:00</span><span><strong>暖心大餐：</strong>包廂享用黑毛和牛壽喜燒熱鍋，肉片薄切軟嫩好入口，搭配甘甜燉白菜與豆腐。</span></li>
+            </ul>
+          </div>
+
+          <div class="card-footer-box">
+            <div class="hotel-line">
+              <span>🏨 Vessel Hotel Campana 薄野（連住第 2 晚）</span>
+              <span class="room-badge">2 間雙床房</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 6 -->
+        <div class="day-card">
+          <div class="card-top">
+            <div>
+              <div class="card-day-title">Day 6 ｜ 北海道神宮祈福・伴手禮採買・帝王蟹宴</div>
+              <div class="card-date-badge">2027/12/29（週三）</div>
+            </div>
+            <span class="steps-pill">約 9,600 步</span>
+          </div>
+
+          <div class="core-info-box">
+            <div class="core-row">
+              <span class="core-label label-meal">🍴 三餐</span>
+              <span class="core-desc"><strong>早：</strong>飯店百匯早餐 ｜ <strong>午：</strong>札幌拉麵共和國味噌拉麵 ｜ <strong>晚：</strong>全熟帝王蟹會席料理（札幌蟹本家包廂）</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-trans">🚗 交通</span>
+              <span class="core-desc">札幌市營地鐵東西線 ＋ 短程計程車（店家全開，從容採買免擔心跨年公休）</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-lug">🧳 行李</span>
+              <span class="core-desc">大行李留置飯店，狸小路就在飯店旁，買完伴手禮隨時提回房間裝箱。</span>
+            </div>
+          </div>
+
+          <div class="schedule-notes-box">
+            <div class="schedule-notes-title">⛩️ 祈福採買與螃蟹大餐</div>
+            <ul class="schedule-notes-list">
+              <li><span class="time-tag">09:30 - 11:30</span><span>漫步北海道神宮雪松林參道，在六花亭神宮茶屋吃現烤熱呼呼「判官餅」。</span></li>
+              <li><span class="time-tag">12:00 - 13:15</span><span>札幌站拉麵共和國享用道產濃郁味噌拉麵。</span></li>
+              <li><span class="time-tag">13:30 - 17:30</span><span>於大丸百貨與狸小路有頂棚拱廊採買六花亭、北菓樓米果與藥妝。</span></li>
+              <li><span class="time-tag">18:15 - 20:15</span><span><strong>全熟螃蟹會席：</strong>享用清蒸帝王蟹腳、炭烤蟹肉、螃蟹火鍋與暖胃蛋花雜炊粥。</span></li>
+              <li><span class="time-tag">20:30 - 22:00</span><span>回飯店泡湯，從容整理戰利品入箱。</span></li>
+            </ul>
+          </div>
+
+          <div class="card-footer-box">
+            <div class="hotel-line">
+              <span>🏨 Vessel Hotel Campana 薄野（連住第 3 晚）</span>
+              <span class="room-badge">2 間雙床房</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 7 -->
+        <div class="day-card">
+          <div class="card-top">
+            <div>
+              <div class="card-day-title">Day 7 ｜ 新千歲機場返抵嘉義（準備台灣跨年！）</div>
+              <div class="card-date-badge">2027/12/30（週四）</div>
+            </div>
+            <span class="steps-pill">約 6,000 步</span>
+          </div>
+
+          <div class="core-info-box">
+            <div class="core-row">
+              <span class="core-label label-meal">🍴 三餐</span>
+              <span class="core-desc"><strong>早：</strong>飯店百匯早餐 ｜ <strong>午：</strong>新千歲機場美食街 / 機上餐 ｜ <strong>晚：</strong>嘉義溫暖返家</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-trans">🚗 交通</span>
+              <span class="core-desc">JR 快速 Airport 號（札幌 ➔ 新千歲 37 分） ➔ 國際航班返台 ➔ 高鐵返回嘉義</span>
+            </div>
+            <div class="core-row">
+              <span class="core-label label-lug">🧳 行李</span>
+              <span class="core-desc">推 4 個大行李箱搭直達機場快線，直通航廈櫃檯託運，輕鬆通關返家。</span>
+            </div>
+          </div>
+
+          <div class="schedule-notes-box">
+            <div class="schedule-notes-title">🛫 返程時程重點</div>
+            <ul class="schedule-notes-list">
+              <li><span class="time-tag">07:00 - 08:00</span><span>悠閒享用飯店最後一頓早餐。</span></li>
+              <li><span class="time-tag">08:30 - 09:15</span><span>搭乘 JR 快速 Airport 號直達新千歲國際線航廈。</span></li>
+              <li><span class="time-tag">09:30 - 11:30</span><span>辦理行李託運與通關，機場免稅店最後補貨白色戀人、ROYCE 生巧克力。</span></li>
+              <li><span class="time-tag">午後 - 傍晚</span><span>平安降落桃園機場，轉乘台灣高鐵返回嘉義。隔天 12/31 剛好在台灣開心跨年！</span></li>
+            </ul>
+          </div>
+
+          <div class="card-footer-box">
+            <div class="hotel-line">
+              <span>🏠 平安返抵嘉義</span>
+              <span class="room-badge">12/31 台灣跨年見</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ==============================================================
+         TAB 3: 搶票與蛋糕預訂清單
+    ============================================================== -->
+    <div id="booking-view" class="view-section">
+      <div class="interactive-list-container">
+        <div class="section-title">搶票、訂房與 12/26 生日蛋糕預訂清單</div>
+        
+        <div class="template-box">
+          <div class="template-title">
+            <span>📋 洞爺湖 12/26 沂庭慶生＋湖景窗邊好座位備註範本（訂房／寫信直接複製使用）</span>
+            <button class="btn-copy" onclick="copyTemplate(this)">一鍵複製日文備註</button>
+          </div>
+          <div class="template-text" id="bday-template">12月26日は誕生日のお祝いで宿泊いたします。夕食のレストランでは、可能であれば湖側の窓際席（4名）をご手配いただけますでしょうか。また、記念日用の丸型デコレーションケーキ（12cm・プレート文字：Happy Birthday Yiting・ロウソク付き）の予約も希望いたします。よろしくお願いいたします。</div>
+        </div>
+
+        <div class="input-bar">
+          <input type="text" id="new-booking-input" class="item-input" placeholder="新增自訂待辦預訂項目..." onkeypress="if(event.key==='Enter') addItem('booking-list-grid', 'new-booking-input')">
+          <button class="btn-add" onclick="addItem('booking-list-grid', 'new-booking-input')">＋ 新增項目</button>
+        </div>
+
+        <div class="items-grid" id="booking-list-grid">
+          
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">1. 傳統航空機票（12/24 函館進、12/30 新千歲出）</span>
+                <span class="item-badge">⏰ 【2027年 1月中旬～2月初】出發前330天開賣第一時間搶訂（玫伶、奐霆、楊恂、沂庭 4人機票）</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">2. 洞爺湖 乃之風（12/26 沂庭生日當晚・一泊二食）</span>
+                <span class="item-badge">⏰ 【2027年 6月～7月】訂房時直接貼上「生日慶生＋湖景窗邊 4 人席」備註</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">3. 函館（2晚）＆ 札幌（3晚）市區飯店</span>
+                <span class="item-badge">⏰ 【2027年 6月～7月】訂 Century Marina 函館、Vessel Campana 薄野（各 2 間雙床房）</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">4. 熱門熟食餐廳包廂（12/28 和牛壽喜燒 ＆ 12/29 螃蟹會席）</span>
+                <span class="item-badge">⏰ 【2027年 11月】用餐前 1～2 個月於官網預約 4 人獨立包廂</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">5. JR 特急北斗號 指定席（附特大行李放置處座位）</span>
+                <span class="item-badge">⏰ 【2027年 11月26日】乘車日 1 個月前開放：12/26 函館➔洞爺、12/27 洞爺➔札幌</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">6. 札幌國際滑雪場 直達巴士（Resort Liner）＋ 3人雪具租借</span>
+                <span class="item-badge">⏰ 【2027年 11月底】預約 12/28 札幌站往返雪場專車及沂庭、楊恂、奐霆 3 套雙板雪具</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">7. 嘉義－桃園 高鐵早鳥對號座車票</span>
+                <span class="item-badge">⏰ 【2027年 11月27日】乘車前 28 天零時搶訂 12/24 去程與 12/30 回程</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">8. 正式確認 12/26 飯店紀念日 12cm 圓形草莓蛋糕</span>
+                <span class="item-badge">⏰ 【2027年 12月中旬】入住前 5 天透過飯店官網或 Email 確認巧克力牌文字與送達時間</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">9. 函館山纜車電子票、日本 eSIM 網卡 ＆ 冬季旅遊不便險</span>
+                <span class="item-badge">⏰ 【2027年 12月中旬】出發前 1～2 週備妥（加保雪季班機延誤險）</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ==============================================================
+         TAB 4: 伴手禮採買清單
+    ============================================================== -->
+    <div id="shopping-view" class="view-section">
+      <div class="interactive-list-container">
+        <div class="section-title">北海道冬季限定伴手禮與防寒裝備清單</div>
+        <p style="font-size: 13.5px; color: var(--slate-text); margin-bottom: 18px;">
+          12/24–12/30 全程日本商店與機場免稅店皆正常營業，可從容挑選：
+        </p>
+
+        <div class="input-bar">
+          <input type="text" id="new-shop-input" class="item-input" placeholder="新增想買的北海道伴手禮或防寒用品..." onkeypress="if(event.key==='Enter') addItem('shopping-list-grid', 'new-shop-input')">
+          <button class="btn-add" onclick="addItem('shopping-list-grid', 'new-shop-input')">＋ 新增項目</button>
+        </div>
+
+        <div class="items-grid" id="shopping-list-grid">
+          
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">鞋底防滑橡膠冰爪（簡易套鞋式）</span>
+                <span class="item-badge">📍 12/24 抵達函館超商 (Seicomart/7-11) 購買，保護玫伶與全家雪地行走防滑</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">Snaffle's 函館限定輕乳酪起司蛋糕</span>
+                <span class="item-badge">📍 12/25 函館金森紅磚倉庫門市（入口即化，配熱茶超搭）</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">北菓樓「開拓おかき」道產海鮮米果（帆立貝 / 甜蝦口味）</span>
+                <span class="item-badge">📍 12/27 小樽童話十字路口本店（鹹香酥脆，道地日式古早味米果）</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">LeTAO 雙層乳酪蛋糕 ＆ 紅茶巧克力</span>
+                <span class="item-badge">📍 12/27 小樽總店（冬季限定甜點）</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">六花亭「判官餅」（神宮茶屋限定現烤紅豆蕎麥麻糬）</span>
+                <span class="item-badge">📍 12/29 北海道神宮參拜後現場熱熱享用</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">六花亭 蘭姆葡萄奶油酥餅 ＆ 草莓白巧克力</span>
+                <span class="item-badge">📍 12/29 札幌大丸百貨或狸小路專賣店</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">北見天然薄荷油（噴霧 / 滾珠棒）</span>
+                <span class="item-badge">📍 12/29 札幌狸小路藥妝店（提神舒緩、泡澡滴幾滴也很舒服）</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+          <div class="checkable-card" onclick="toggleCard(this)">
+            <div class="card-left">
+              <div class="custom-checkbox"></div>
+              <div>
+                <span class="item-main-text">白色戀人鐵盒餅乾 ＆ ROYCE 生巧克力</span>
+                <span class="item-badge">📍 12/30 新千歲機場免稅店統一購買（免塞行李箱重量，直接提上飛機）</span>
+              </div>
+            </div>
+            <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ==============================================================
+         TAB 5: 4 人預算與雪國叮嚀
+    ============================================================== -->
+    <div id="budget-view" class="view-section">
+      <div class="bottom-info-grid">
+        
+        <div class="table-panel">
+          <div class="section-title">每人費用預算估算（2027/12/24 – 12/30 聖誕檔期）</div>
+          <table class="budget-table">
+            <thead>
+              <tr>
+                <th>項目</th>
+                <th>預估金額 (NTD / 人)</th>
+                <th>4 人同行說明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>國際機票（傳統航空）</strong></td>
+                <td class="amount-cell">NT$ 20,000 ~ 26,000</td>
+                <td>函館進、新千歲出（避開12/31與1/1最高峰，2027年1~2月搶票）</td>
+              </tr>
+              <tr>
+                <td><strong>住宿費用（6 晚）</strong></td>
+                <td class="amount-cell">NT$ 17,000 ~ 22,000</td>
+                <td>函館2晚＋洞爺湖1晚(乃之風一泊二食)＋札幌3晚（均攤2間雙床房/四人房）</td>
+              </tr>
+              <tr>
+                <td><strong>全段交通（台＋日）</strong></td>
+                <td class="amount-cell">NT$ 7,000 ~ 8,000</td>
+                <td>嘉義桃園高鐵來回、JR特急北斗號指定席、小樽快車、滑雪專車與短程計程車</td>
+              </tr>
+              <tr>
+                <td><strong>餐飲、蛋糕與門票</strong></td>
+                <td class="amount-cell">NT$ 7,500 ~ 9,500</td>
+                <td>含和牛壽喜燒包廂、全熟帝王蟹會席、12cm生日圓蛋糕、函館山纜車、五稜郭塔</td>
+              </tr>
+              <tr>
+                <td><strong>滑雪全套裝備租借</strong></td>
+                <td class="amount-cell">NT$ 2,500 ~ 3,500</td>
+                <td>僅滑雪的 3 人計算（玫伶在暖氣咖啡廳賞雪此項為 0）</td>
+              </tr>
+              <tr>
+                <td><strong>保險與 eSIM 網卡</strong></td>
+                <td class="amount-cell">NT$ 1,200</td>
+                <td>7天高速吃到飽 eSIM ＋ 冬季雪國旅遊不便險與海外醫療險</td>
+              </tr>
+              <tr style="background: rgba(22, 48, 43, 0.08);">
+                <td><strong>每人預估總花費</strong></td>
+                <td class="amount-cell" style="font-size: 15.5px;">約 NT$ 52,000 ~ 68,000</td>
+                <td><em>高CP值務實估價（不含個人伴手禮採買）</em></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="notes-panel">
+          <div class="section-title">聖誕與生日雪國貼心叮嚀</div>
+
+          <div class="note-card bday-note">
+            <strong>🎂 1. 12/26 生日蛋糕與好座位秘訣：</strong>
+            透過乃之風官網加購紀念日 12cm 圓形草莓鮮奶油蛋糕（約 3,500～4,500 日圓），並提前備註慶生，飯店通常會優先安排湖景窗邊四人席，餐後直接送上燭光蛋糕，儀式感與CP值兼具！
+          </div>
+
+          <div class="note-card">
+            <strong>🧣 2. 比迪士尼更舒適的防寒穿搭：</strong>
+            北海道沒有東京灣的濕冷強海風，且室內暖氣全開（22~24°C）。只需穿「發熱衣＋針織毛衣＋防風長版羽絨外套」，搭配遮耳毛帽與手套，進室內脫外套即可。
+          </div>
+
+          <div class="note-card">
+            <strong>🥾 3. 雪地防滑與步數保護：</strong>
+            務必穿防水防滑雪靴，抵達函館第一晚就去超商買「套鞋式橡膠冰爪」。4 人同行搭市區短程計程車（起跳約 600~700 日圓）每人分攤不到台幣 40 元，能大幅減少在雪地步行的體力消耗。
+          </div>
+
+          <div class="note-card">
+            <strong>🎆 4. 雙重節慶完美銜接：</strong>
+            12/25 晚上 18:00 在函館金森紅磚倉庫海灣欣賞浪漫的聖誕煙火；12/30 晚上平安返台，隔天 12/31 剛好在台灣與朋友熱鬧跨年！
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function switchTab(sectionId, btn) {
+      document.querySelectorAll('.view-section').forEach(sec => sec.classList.remove('active'));
+      document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(sectionId).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    function toggleCard(el) {
+      el.classList.toggle('checked');
+    }
+
+    function deleteCard(event, btn) {
+      event.stopPropagation();
+      btn.closest('.checkable-card').remove();
+    }
+
+    function copyTemplate(btn) {
+      const text = document.getElementById('bday-template').innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.innerText;
+        btn.innerText = '✓ 已複製到剪貼簿';
+        setTimeout(() => { btn.innerText = orig; }, 2000);
+      });
+    }
+
+    function addItem(gridId, inputId) {
+      const input = document.getElementById(inputId);
+      const val = input.value.trim();
+      if (!val) return;
+
+      const grid = document.getElementById(gridId);
+      const newCard = document.createElement('div');
+      newCard.className = 'checkable-card';
+      newCard.onclick = function() { toggleCard(this); };
+
+      newCard.innerHTML = `
+        <div class="card-left">
+          <div class="custom-checkbox"></div>
+          <div>
+            <span class="item-main-text">${escapeHtml(val)}</span>
+            <span class="item-badge">📌 自訂新增項目</span>
+          </div>
+        </div>
+        <button class="btn-del" onclick="deleteCard(event, this)">✕</button>
+      `;
+
+      grid.appendChild(newCard);
+      input.value = '';
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    // 聖誕雪花與金色星芒飄落動畫
+    const canvas = document.getElementById('snow-canvas');
+    const ctx = canvas.getContext('2d');
+    let width, height;
+    let particles = [];
+
+    function resize() {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    }
+
+    class Particle {
+      constructor() {
+        this.reset();
+      }
+      reset() {
+        this.x = Math.random() * width;
+        this.y = Math.random() * -height;
+        this.isGold = Math.random() < 0.16;
+        this.radius = this.isGold ? (Math.random() * 1.8 + 0.8) : (Math.random() * 2.5 + 1.0);
+        this.speedY = Math.random() * 0.75 + 0.35;
+        this.speedX = Math.random() * 0.5 - 0.25;
+        this.opacity = Math.random() * 0.6 + 0.25;
+      }
+      update() {
+        this.y += this.speedY;
+        this.x += this.speedX;
+        if (this.y > height) {
+          this.reset();
+          this.y = 0;
+        }
+      }
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+        if (this.isGold) {
+          ctx.fillStyle = `rgba(234, 179, 8, ${this.opacity})`;
+        } else {
+          ctx.fillStyle = `rgba(203, 213, 225, ${this.opacity + 0.15})`;
+        }
+        ctx.fill();
+      }
+    }
+
+    function initParticles() {
+      particles = [];
+      const count = Math.floor(window.innerWidth / 16);
+      for (let i = 0; i < count; i++) {
+        particles.push(new Particle());
+      }
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, width, height);
+      for (let p of particles) {
+        p.update();
+        p.draw();
+      }
+      requestAnimationFrame(animate);
+    }
+
+    window.addEventListener('resize', () => {
+      resize();
+      initParticles();
+    });
+
+    resize();
+    initParticles();
+    animate();
+  </script>
+</body>
+</html>
